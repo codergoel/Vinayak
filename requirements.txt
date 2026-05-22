@@ -1,0 +1,2 @@
+# Phase 1: foundation only (stdlib sqlite3 — no extra deps yet)
+# Dependencies for later phases will be added incrementally.
